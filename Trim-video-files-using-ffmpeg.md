@@ -1,3 +1,5 @@
+Python approaches 
+
 ```
 import os
 import subprocess
@@ -31,4 +33,11 @@ extract_minutes = XXXXXXXXXXXXXXX  # TODO: Change this to the desired number of 
 
 extract_first_minutes(source_directory, extract_minutes)
 
+```
+
+
+
+CMD line ffmpeg approaches
+```
+ffmpeg -ss 00:00:00 -to 00:01:00 -i "G:/My Drive/Project/[1] Lateral septum AD agression/behavioral test/videos_clips/WIN_20230508_15_34_01_Pro.mp4" -c copy "G:/My Drive/Project/[1] Lateral septum AD agression/behavioral test/videos_clips/WIN_20230508_15_34_01_Pro_1min.mp4"
 ```
